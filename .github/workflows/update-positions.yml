@@ -1,0 +1,43 @@
+name: update-positions
+
+on:
+  push:
+    branches: [main]          # 首次推送 / 每次改代码都会跑一次
+  schedule:
+    - cron: "17 * * * *"     # 每小时 17 分（UTC）；公开仓库 Actions 分钟数不限
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: crawl
+  cancel-in-progress: false
+
+jobs:
+  crawl:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: 安装依赖
+        run: pip install requests beautifulsoup4 feedparser
+
+      - name: 抓取岗位
+        run: python crawler/fetch_positions.py --out positions.json --debug
+
+      - name: 提交数据（有变化才提交）
+        run: |
+          git config user.name  "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add positions.json
+          if git diff --cached --quiet; then
+            echo "无变化，跳过提交"
+          else
+            git commit -m "chore: positions $(date -u +%Y-%m-%dT%H:%MZ)"
+            git push
+          fi
