@@ -1,13 +1,13 @@
 {
   "updated": "2026-12-13",
-  "fetched_at": "2026-12-13 07:28",
+  "fetched_at": "2026-12-13 23:46",
   "generated_by": "fetch_positions.py",
-  "count": 69,
+  "count": 68,
   "report": [
     {
       "id": "eth",
       "ok": true,
-      "count": 47
+      "count": 46
     },
     {
       "id": "jobsacuk",
@@ -347,7 +347,7 @@
       "source": "ETH Zurich"
     },
     {
-      "title": "Doctoral position: directed evolution and predictive modeling of bridge recombinases",
+      "title": "Doctoral position: Continuous evolution and predictive modeling of bridge recombinases",
       "zh": "",
       "org": "ETH Zurich",
       "orgShort": "ETH Zurich",
@@ -703,26 +703,6 @@
       "deadline": null,
       "url": "https://www.jobs.ethz.ch/job/view/JOPG_ethz_VHL83kyFBbwBQD0AfO",
       "note": "Institute of Geodesy and Photogrammetry",
-      "kind": "position",
-      "source": "ETH Zurich"
-    },
-    {
-      "title": "Doctoral Position in Magnetic Resonance Applications in Porous Media",
-      "zh": "",
-      "org": "ETH Zurich",
-      "orgShort": "ETH Zurich",
-      "city": "",
-      "country": "瑞士",
-      "cc": "CH",
-      "field": [
-        "地球与环境"
-      ],
-      "fund": "见原帖",
-      "posted": null,
-      "found": "2026-12-13",
-      "deadline": null,
-      "url": "https://www.jobs.ethz.ch/job/view/JOPG_ethz_Ffaznrmc4kvEhwnOKA",
-      "note": "Department of Earth and Planetary Sciences (D-EAPS)",
       "kind": "position",
       "source": "ETH Zurich"
     },
