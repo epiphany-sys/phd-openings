@@ -1,13 +1,13 @@
 {
   "updated": "2026-12-17",
-  "fetched_at": "2026-12-17 12:59",
+  "fetched_at": "2026-12-17 18:26",
   "generated_by": "fetch_positions.py",
-  "count": 65,
+  "count": 66,
   "report": [
     {
       "id": "eth",
       "ok": true,
-      "count": 43
+      "count": 44
     },
     {
       "id": "jobsacuk",
@@ -33,6 +33,26 @@
     "maxiv": "招聘页 404，已迁移"
   },
   "positions": [
+    {
+      "title": "Doctoral Student in Smart Manufacturing",
+      "zh": "",
+      "org": "ETH Zurich",
+      "orgShort": "ETH Zurich",
+      "city": "",
+      "country": "瑞士",
+      "cc": "CH",
+      "field": [
+        "经济与管理"
+      ],
+      "fund": "见原帖",
+      "posted": null,
+      "found": "2026-12-17",
+      "deadline": null,
+      "url": "https://www.jobs.ethz.ch/job/view/JOPG_ethz_NOTTLP53VK25tkl8Ej",
+      "note": "Production and Operations Management",
+      "kind": "position",
+      "source": "ETH Zurich"
+    },
     {
       "title": "Two Doctoral Positions in Tropical Forest Ecology, Animal-Plant Interactions and Forest Restoration",
       "zh": "",
