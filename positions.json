@@ -1,13 +1,13 @@
 {
   "updated": "2026-12-18",
-  "fetched_at": "2026-12-18 09:33",
+  "fetched_at": "2026-12-18 16:14",
   "generated_by": "fetch_positions.py",
-  "count": 67,
+  "count": 69,
   "report": [
     {
       "id": "eth",
       "ok": true,
-      "count": 45
+      "count": 47
     },
     {
       "id": "jobsacuk",
@@ -51,6 +51,48 @@
       "deadline": null,
       "url": "https://www.jobs.ethz.ch/job/view/JOPG_ethz_fV3FNoofTG427Xo88T",
       "note": "Institute for Mechanical Systems",
+      "kind": "position",
+      "source": "ETH Zurich"
+    },
+    {
+      "title": "Three Doctoral Positions in Architectural History and Theory – SNSF Project “Thermal Domesticity in Switzerland”",
+      "zh": "",
+      "org": "ETH Zurich",
+      "orgShort": "ETH Zurich",
+      "city": "",
+      "country": "瑞士",
+      "cc": "CH",
+      "field": [
+        "社会科学"
+      ],
+      "fund": "见原帖",
+      "posted": null,
+      "found": "2026-12-18",
+      "deadline": null,
+      "url": "https://www.jobs.ethz.ch/job/view/JOPG_ethz_VZF6PFilHaDDBT2kyy",
+      "note": "Department of Architecture (D-ARCH), Institute for the History and Theory of Architecture ",
+      "kind": "position",
+      "source": "ETH Zurich"
+    },
+    {
+      "title": "Doctoral student in Suspended Sediment Dynamics in Alpine Catchments",
+      "zh": "",
+      "org": "ETH Zurich",
+      "orgShort": "ETH Zurich",
+      "city": "",
+      "country": "瑞士",
+      "cc": "CH",
+      "field": [
+        "电子显微学",
+        "工程",
+        "地球与环境"
+      ],
+      "fund": "见原帖",
+      "posted": null,
+      "found": "2026-12-18",
+      "deadline": null,
+      "url": "https://www.jobs.ethz.ch/job/view/JOPG_ethz_3sgHjcIPZ4pFI1uvhy",
+      "note": "Chair of Hydrology and River System Science, Institute of Environmental Engineering",
       "kind": "position",
       "source": "ETH Zurich"
     },
