@@ -1,13 +1,13 @@
 {
   "updated": "2026-12-18",
-  "fetched_at": "2026-12-18 02:18",
+  "fetched_at": "2026-12-18 09:33",
   "generated_by": "fetch_positions.py",
-  "count": 66,
+  "count": 67,
   "report": [
     {
       "id": "eth",
       "ok": true,
-      "count": 44
+      "count": 45
     },
     {
       "id": "jobsacuk",
@@ -33,6 +33,27 @@
     "maxiv": "招聘页 404，已迁移"
   },
   "positions": [
+    {
+      "title": "PhD position in Modeling and Control of Nonlinear Dynamical Systems from Data",
+      "zh": "",
+      "org": "ETH Zurich",
+      "orgShort": "ETH Zurich",
+      "city": "",
+      "country": "瑞士",
+      "cc": "CH",
+      "field": [
+        "电子显微学",
+        "工程"
+      ],
+      "fund": "见原帖",
+      "posted": null,
+      "found": "2026-12-18",
+      "deadline": null,
+      "url": "https://www.jobs.ethz.ch/job/view/JOPG_ethz_fV3FNoofTG427Xo88T",
+      "note": "Institute for Mechanical Systems",
+      "kind": "position",
+      "source": "ETH Zurich"
+    },
     {
       "title": "Doctoral Student in Smart Manufacturing",
       "zh": "",
@@ -1023,6 +1044,24 @@
       "source": "jobs.ac.uk"
     },
     {
+      "title": "PhD Studentship: School of Computing PhD (GTA) Studentship",
+      "zh": "",
+      "org": "jobs.ac.uk",
+      "orgShort": "jobs.ac.uk",
+      "city": "",
+      "country": "英国",
+      "cc": "UK",
+      "field": [],
+      "fund": "见原帖",
+      "posted": null,
+      "found": "2026-12-18",
+      "deadline": null,
+      "url": "https://www.jobs.ac.uk/job/DUA175/phd-studentship-school-of-computing-phd-gta-studentship",
+      "note": "",
+      "kind": "position",
+      "source": "jobs.ac.uk"
+    },
+    {
       "title": "Education MPhil/PhD",
       "zh": "",
       "org": "jobs.ac.uk",
@@ -1346,24 +1385,6 @@
       "found": "2026-12-18",
       "deadline": null,
       "url": "https://www.jobs.ac.uk/job/DTF911/biomedical-ai-phd",
-      "note": "",
-      "kind": "position",
-      "source": "jobs.ac.uk"
-    },
-    {
-      "title": "Life Sciences PhD",
-      "zh": "",
-      "org": "jobs.ac.uk",
-      "orgShort": "jobs.ac.uk",
-      "city": "",
-      "country": "英国",
-      "cc": "UK",
-      "field": [],
-      "fund": "见原帖",
-      "posted": null,
-      "found": "2026-12-18",
-      "deadline": null,
-      "url": "https://www.jobs.ac.uk/job/DTF962/life-sciences-phd",
       "note": "",
       "kind": "position",
       "source": "jobs.ac.uk"
