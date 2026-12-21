@@ -1,13 +1,13 @@
 {
   "updated": "2026-12-21",
-  "fetched_at": "2026-12-21 05:37",
+  "fetched_at": "2026-12-21 15:13",
   "generated_by": "fetch_positions.py",
-  "count": 69,
+  "count": 70,
   "report": [
     {
       "id": "eth",
       "ok": true,
-      "count": 47
+      "count": 48
     },
     {
       "id": "jobsacuk",
@@ -33,6 +33,28 @@
     "maxiv": "招聘页 404，已迁移"
   },
   "positions": [
+    {
+      "title": "Doctoral Positions in Robot Learning and Soft, Musculoskeletal, and Biohybrid Robotics",
+      "zh": "",
+      "org": "ETH Zurich",
+      "orgShort": "ETH Zurich",
+      "city": "",
+      "country": "瑞士",
+      "cc": "CH",
+      "field": [
+        "电子显微学",
+        "生命科学",
+        "工程"
+      ],
+      "fund": "见原帖",
+      "posted": null,
+      "found": "2026-12-21",
+      "deadline": null,
+      "url": "https://www.jobs.ethz.ch/job/view/JOPG_ethz_XjRcvMcoK2GV8aa5DP",
+      "note": "Soft Robotics Lab, Institute for Robotics and Intelligent Systems (IRIS), Department of Me",
+      "kind": "position",
+      "source": "ETH Zurich"
+    },
     {
       "title": "PhD position in Modeling and Control of Nonlinear Dynamical Systems from Data",
       "zh": "",
