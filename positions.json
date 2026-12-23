@@ -1,6 +1,6 @@
 {
   "updated": "2026-12-23",
-  "fetched_at": "2026-12-23 00:28",
+  "fetched_at": "2026-12-23 07:13",
   "generated_by": "fetch_positions.py",
   "count": 68,
   "report": [
@@ -1082,24 +1082,6 @@
       "source": "jobs.ac.uk"
     },
     {
-      "title": "Literary Practice PhD",
-      "zh": "",
-      "org": "jobs.ac.uk",
-      "orgShort": "jobs.ac.uk",
-      "city": "",
-      "country": "英国",
-      "cc": "UK",
-      "field": [],
-      "fund": "见原帖",
-      "posted": null,
-      "found": "2026-12-23",
-      "deadline": null,
-      "url": "https://www.jobs.ac.uk/job/DTF968/literary-practice-phd",
-      "note": "",
-      "kind": "position",
-      "source": "jobs.ac.uk"
-    },
-    {
       "title": "Data Visualisation PhD",
       "zh": "",
       "org": "jobs.ac.uk",
@@ -1113,6 +1095,24 @@
       "found": "2026-12-23",
       "deadline": null,
       "url": "https://www.jobs.ac.uk/job/DTF930/data-visualisation-phd",
+      "note": "",
+      "kind": "position",
+      "source": "jobs.ac.uk"
+    },
+    {
+      "title": "Literary Practice PhD",
+      "zh": "",
+      "org": "jobs.ac.uk",
+      "orgShort": "jobs.ac.uk",
+      "city": "",
+      "country": "英国",
+      "cc": "UK",
+      "field": [],
+      "fund": "见原帖",
+      "posted": null,
+      "found": "2026-12-23",
+      "deadline": null,
+      "url": "https://www.jobs.ac.uk/job/DTF968/literary-practice-phd",
       "note": "",
       "kind": "position",
       "source": "jobs.ac.uk"
@@ -1138,24 +1138,6 @@
       "source": "jobs.ac.uk"
     },
     {
-      "title": "Life Sciences PhD",
-      "zh": "",
-      "org": "jobs.ac.uk",
-      "orgShort": "jobs.ac.uk",
-      "city": "",
-      "country": "英国",
-      "cc": "UK",
-      "field": [],
-      "fund": "见原帖",
-      "posted": null,
-      "found": "2026-12-23",
-      "deadline": null,
-      "url": "https://www.jobs.ac.uk/job/DTF962/life-sciences-phd",
-      "note": "",
-      "kind": "position",
-      "source": "jobs.ac.uk"
-    },
-    {
       "title": "Employment Research PhD",
       "zh": "",
       "org": "jobs.ac.uk",
@@ -1174,47 +1156,7 @@
       "source": "jobs.ac.uk"
     },
     {
-      "title": "Mathematics MPhil/PhD",
-      "zh": "",
-      "org": "jobs.ac.uk",
-      "orgShort": "jobs.ac.uk",
-      "city": "",
-      "country": "英国",
-      "cc": "UK",
-      "field": [
-        "数学与统计"
-      ],
-      "fund": "见原帖",
-      "posted": null,
-      "found": "2026-12-23",
-      "deadline": null,
-      "url": "https://www.jobs.ac.uk/job/DTI704/mathematics-mphil-phd",
-      "note": "",
-      "kind": "position",
-      "source": "jobs.ac.uk"
-    },
-    {
-      "title": "Education MPhil/PhD",
-      "zh": "",
-      "org": "jobs.ac.uk",
-      "orgShort": "jobs.ac.uk",
-      "city": "",
-      "country": "英国",
-      "cc": "UK",
-      "field": [
-        "社会科学"
-      ],
-      "fund": "见原帖",
-      "posted": null,
-      "found": "2026-12-23",
-      "deadline": null,
-      "url": "https://www.jobs.ac.uk/job/DTG646/education-mphil-phd",
-      "note": "",
-      "kind": "position",
-      "source": "jobs.ac.uk"
-    },
-    {
-      "title": "Psychology MPhil/PhD",
+      "title": "Life Sciences PhD",
       "zh": "",
       "org": "jobs.ac.uk",
       "orgShort": "jobs.ac.uk",
@@ -1226,27 +1168,7 @@
       "posted": null,
       "found": "2026-12-23",
       "deadline": null,
-      "url": "https://www.jobs.ac.uk/job/DTI705/psychology-mphil-phd",
-      "note": "",
-      "kind": "position",
-      "source": "jobs.ac.uk"
-    },
-    {
-      "title": "History MPhil/PhD",
-      "zh": "",
-      "org": "jobs.ac.uk",
-      "orgShort": "jobs.ac.uk",
-      "city": "",
-      "country": "英国",
-      "cc": "UK",
-      "field": [
-        "社会科学"
-      ],
-      "fund": "见原帖",
-      "posted": null,
-      "found": "2026-12-23",
-      "deadline": null,
-      "url": "https://www.jobs.ac.uk/job/DTH229/history-mphil-phd",
+      "url": "https://www.jobs.ac.uk/job/DTF962/life-sciences-phd",
       "note": "",
       "kind": "position",
       "source": "jobs.ac.uk"
@@ -1272,6 +1194,64 @@
       "source": "jobs.ac.uk"
     },
     {
+      "title": "History MPhil/PhD",
+      "zh": "",
+      "org": "jobs.ac.uk",
+      "orgShort": "jobs.ac.uk",
+      "city": "",
+      "country": "英国",
+      "cc": "UK",
+      "field": [
+        "社会科学"
+      ],
+      "fund": "见原帖",
+      "posted": null,
+      "found": "2026-12-23",
+      "deadline": null,
+      "url": "https://www.jobs.ac.uk/job/DTH229/history-mphil-phd",
+      "note": "",
+      "kind": "position",
+      "source": "jobs.ac.uk"
+    },
+    {
+      "title": "Psychology MPhil/PhD",
+      "zh": "",
+      "org": "jobs.ac.uk",
+      "orgShort": "jobs.ac.uk",
+      "city": "",
+      "country": "英国",
+      "cc": "UK",
+      "field": [],
+      "fund": "见原帖",
+      "posted": null,
+      "found": "2026-12-23",
+      "deadline": null,
+      "url": "https://www.jobs.ac.uk/job/DTI705/psychology-mphil-phd",
+      "note": "",
+      "kind": "position",
+      "source": "jobs.ac.uk"
+    },
+    {
+      "title": "Mathematics MPhil/PhD",
+      "zh": "",
+      "org": "jobs.ac.uk",
+      "orgShort": "jobs.ac.uk",
+      "city": "",
+      "country": "英国",
+      "cc": "UK",
+      "field": [
+        "数学与统计"
+      ],
+      "fund": "见原帖",
+      "posted": null,
+      "found": "2026-12-23",
+      "deadline": null,
+      "url": "https://www.jobs.ac.uk/job/DTI704/mathematics-mphil-phd",
+      "note": "",
+      "kind": "position",
+      "source": "jobs.ac.uk"
+    },
+    {
       "title": "Italian MPhil/PhD",
       "zh": "",
       "org": "jobs.ac.uk",
@@ -1285,6 +1265,26 @@
       "found": "2026-12-23",
       "deadline": null,
       "url": "https://www.jobs.ac.uk/job/DTI698/italian-mphil-phd",
+      "note": "",
+      "kind": "position",
+      "source": "jobs.ac.uk"
+    },
+    {
+      "title": "Education MPhil/PhD",
+      "zh": "",
+      "org": "jobs.ac.uk",
+      "orgShort": "jobs.ac.uk",
+      "city": "",
+      "country": "英国",
+      "cc": "UK",
+      "field": [
+        "社会科学"
+      ],
+      "fund": "见原帖",
+      "posted": null,
+      "found": "2026-12-23",
+      "deadline": null,
+      "url": "https://www.jobs.ac.uk/job/DTG646/education-mphil-phd",
       "note": "",
       "kind": "position",
       "source": "jobs.ac.uk"
@@ -1370,6 +1370,26 @@
       "source": "jobs.ac.uk"
     },
     {
+      "title": "PhD Studentship in Finance",
+      "zh": "",
+      "org": "jobs.ac.uk",
+      "orgShort": "jobs.ac.uk",
+      "city": "",
+      "country": "英国",
+      "cc": "UK",
+      "field": [
+        "经济与管理"
+      ],
+      "fund": "见原帖",
+      "posted": null,
+      "found": "2026-12-23",
+      "deadline": null,
+      "url": "https://www.jobs.ac.uk/job/DTP311/phd-studentship-in-finance",
+      "note": "",
+      "kind": "position",
+      "source": "jobs.ac.uk"
+    },
+    {
       "title": "PhD Studentship in Accounting",
       "zh": "",
       "org": "jobs.ac.uk",
@@ -1385,24 +1405,6 @@
       "found": "2026-12-23",
       "deadline": null,
       "url": "https://www.jobs.ac.uk/job/DTP303/phd-studentship-in-accounting",
-      "note": "",
-      "kind": "position",
-      "source": "jobs.ac.uk"
-    },
-    {
-      "title": "PhD Internship Programme",
-      "zh": "",
-      "org": "jobs.ac.uk",
-      "orgShort": "jobs.ac.uk",
-      "city": "",
-      "country": "英国",
-      "cc": "UK",
-      "field": [],
-      "fund": "见原帖",
-      "posted": null,
-      "found": "2026-12-23",
-      "deadline": null,
-      "url": "https://www.jobs.ac.uk/job/DTP620/phd-internship-programme",
       "note": "",
       "kind": "position",
       "source": "jobs.ac.uk"
